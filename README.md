@@ -1,10 +1,10 @@
 # 💫 About Me:
 - My name is Yasin Hessnawi
-- 🔭 I’m currently working on [Open Persona](https://.vercel.app)
+- 🔭 I’m currently working on [Open Persona](https://github.com/yasinhessnawi1/open-personas) and [Physgate](https://github.com/yasinhessnawi1/physgate)
 
 - 🌱 I’m currently learning **AI**
 
-- 👯 I’m looking to collaborate on [Open Persona](https://.vercel.app)
+- 👯 I’m looking to collaborate on [Open Persona](https://openpersonasai.com)
 
 - 👨‍💻 All of my projects are available at [https://yasinhessnnawi.online](https://yasinhessnnawi.online)
 
