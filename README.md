@@ -12,6 +12,7 @@
 My name is Yasin Hessnawi. I am a master's student in artificial intelligence at the University of Agder in Norway, graduating in June 2027. I co-founded [Safe Media AI](https://github.com/SafeMediAI), where I lead DeclassifAI, and I build language model agents at Green Norway. I am open to opportunities from summer 2027.
 
 - 🔭 I'm currently working on [Open Persona](https://github.com/yasinhessnawi1/Open-Personas) and [Physgate](https://github.com/yasinhessnawi1/physgate)
+- 💼 At Green Norway I work as [`yasinh99`](https://github.com/yasinh99)
 - 🌱 I'm currently learning **AI**
 - 👯 I'm looking to collaborate on [Open Persona](https://openpersonas.si)
 - 👨‍💻 All of my projects are available at [yasinhessnawi.online](https://yasinhessnawi.online)
